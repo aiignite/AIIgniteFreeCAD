@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from .backup import backup_fcstd, list_backups, prune_backups, restore_fcstd
+from .drawing import generate_part_drawing_package
 from .parametric import ParameterTable
 from .rpc_client import FreeCADRPCClient
 from .validator import ValidationSpec, generate_freecad_validation_code
@@ -79,6 +80,20 @@ def _cmd_rpc_probe(args: argparse.Namespace) -> int:
     return 0 if status.reachable else 1
 
 
+def _cmd_draw_parts(args: argparse.Namespace) -> int:
+    part_list = [p.strip() for p in args.parts.split(",") if p.strip()] if args.parts else None
+    sa_list = [g.strip() for g in args.subassemblies.split(",") if g.strip()] if args.subassemblies else None
+    summary = generate_part_drawing_package(
+        fcstd_path=args.model,
+        out_dir=args.out,
+        part_names=part_list,
+        include_assembly=args.include_assembly,
+        subassembly_groups=sa_list,
+    )
+    print(json.dumps(summary, indent=2, ensure_ascii=False))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="fc-workflow",
@@ -128,6 +143,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_rpc.add_argument("--port", type=int, default=9875)
     p_rpc.add_argument("--timeout", type=float, default=3.0)
     p_rpc.set_defaults(func=_cmd_rpc_probe)
+
+    p_draw = sub.add_parser("draw-parts", help="Generate 3-tier GB/T A3 PDF (GA -> SA -> Parts) & 1:1 DXF drawings")
+    p_draw.add_argument("model", help="Path to source .FCStd file")
+    p_draw.add_argument("--out", required=True, help="Output directory for drawing package")
+    p_draw.add_argument("--parts", default=None, help="Comma-separated Level-3 part names")
+    p_draw.add_argument("--include-assembly", action="store_true", help="Include Level-1 General Assembly (GA-01) as Page 1")
+    p_draw.add_argument("--subassemblies", default=None, help="Comma-separated Level-2 subassembly group names (SA-01..SA-0N)")
+    p_draw.set_defaults(func=_cmd_draw_parts)
 
     return parser
 

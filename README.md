@@ -21,7 +21,12 @@ FreeCAD 1.1+（MCP Addon / XML-RPC 127.0.0.1:9875）
 
 ```text
 .
-├── .agents/rules/freecad-workflow.md   # Antigravity 项目级规则（先方案、参数化、备份、数值校验）
+├── .agents/
+│   ├── rules/
+│   │   ├── freecad-workflow.md         # Antigravity 3D 建模规范（先方案、参数化、备份、数值校验）
+│   │   └── freecad-drawing-spec.md     # GB/T 第一视角单部件出图与尺寸标注规范
+│   └── skills/
+│       └── freecad-part-drawing/       # 可复用单部件全尺寸加工出图技能（含矩阵与避坑手册）
 ├── config/mcp_config.example.json      # Antigravity IDE MCP 配置模板
 ├── scripts/
 │   ├── setup_macos.sh                  # macOS 一键安装 FreeCADMCP 插件 + 写入 MCP 配置
@@ -30,6 +35,7 @@ FreeCAD 1.1+（MCP Addon / XML-RPC 127.0.0.1:9875）
 │   ├── backup.py                       # .FCStd 自动快照备份、列表、回滚、清理
 │   ├── parametric.py                   # 参数表 JSON <-> FreeCAD Spreadsheet 代码生成
 │   ├── validator.py                    # 几何与数值校验引擎（单实体/有效性/包围盒/体积/孔径/壁厚）
+│   ├── drawing.py                      # 单部件自动分类、标准比例防碰撞排布、孔阵列标注与 PDF/DXF 引擎
 │   ├── rpc_client.py                   # FreeCADMCP XML-RPC 探测与脚本执行客户端
 │   └── cli.py                          # 统一命令行工具 `fc-workflow`
 ├── examples/
@@ -86,6 +92,9 @@ PYTHONPATH=src python3 -m freecad_workflow.cli gen-validator examples/plate_4hol
 
 # 探测 FreeCAD XML-RPC (127.0.0.1:9875) 是否在线
 PYTHONPATH=src python3 -m freecad_workflow.cli rpc-probe
+
+# 自动为 .FCStd 中每个部件生成带完整尺寸标注的 A3 PDF、1:1 DXF 与 TechDraw 工程页
+PYTHONPATH=src python3 -m freecad_workflow.cli draw-parts output/Plate4Holes.FCStd --out output/drawings_plate4holes --parts PlateWithHoles
 ```
 
 ## 运行测试
