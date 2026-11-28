@@ -1,0 +1,12 @@
+{
+  "expected_solids": 1,
+  "require_valid_shape": true,
+  "require_closed": true,
+  "expected_volume_mm3": 11607.3009,
+  "volume_tolerance_pct": 0.05,
+  "expected_bbox_mm": [60.0, 40.0, 5.0],
+  "bbox_tolerance_mm": 0.02,
+  "expected_hole_count": 4,
+  "expected_hole_diameter_mm": 5.0,
+  "hole_diameter_tolerance_mm": 0.02
+}

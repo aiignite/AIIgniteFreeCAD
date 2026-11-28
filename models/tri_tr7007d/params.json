@@ -1,0 +1,31 @@
+{
+  "model_name": "TRI_TR7007D_3D_SPI",
+  "sheet_name": "Params",
+  "parameters": [
+    { "alias": "body_width", "value": 1100.0, "unit": "mm", "description": "主机箱总宽 (X)" },
+    { "alias": "body_depth", "value": 1540.0, "unit": "mm", "description": "主机箱总深 (Y)" },
+    { "alias": "body_height", "value": 1550.0, "unit": "mm", "description": "主机箱主体高度 (Z)" },
+    { "alias": "wall_thickness", "value": 45.0, "unit": "mm", "description": "钣金箱体壁厚" },
+    { "alias": "foot_height", "value": 90.0, "unit": "mm", "description": "调节地脚总高度" },
+    { "alias": "foot_x", "value": 455.0, "unit": "mm", "description": "地脚左右半距" },
+    { "alias": "foot_y", "value": 640.0, "unit": "mm", "description": "地脚前后半距" },
+    { "alias": "front_chamfer_y", "value": 135.0, "unit": "mm", "description": "前顶斜面倒角深度" },
+    { "alias": "front_chamfer_z", "value": 120.0, "unit": "mm", "description": "前顶斜面倒角高度" },
+    { "alias": "conveyor_z", "value": 900.0, "unit": "mm", "description": "SMEMA PCB 传送轨高度" },
+    { "alias": "slot_height", "value": 200.0, "unit": "mm", "description": "侧板进出板槽高度" },
+    { "alias": "slot_width", "value": 560.0, "unit": "mm", "description": "侧板进出板槽宽度" },
+    { "alias": "hood_width", "value": 942.0, "unit": "mm", "description": "前部上翻检修盖宽度" },
+    { "alias": "control_height", "value": 172.0, "unit": "mm", "description": "前部磨砂黑控制条高度" },
+    { "alias": "door_width", "value": 468.0, "unit": "mm", "description": "单扇下柜门宽度" },
+    { "alias": "door_height", "value": 542.0, "unit": "mm", "description": "下柜门高度" },
+    { "alias": "tower_height", "value": 520.0, "unit": "mm", "description": "顶部三色信号塔高度" },
+    { "alias": "tower_lamp_dia", "value": 54.0, "unit": "mm", "description": "信号塔灯柱直径" },
+    { "alias": "monitor_w", "value": 565.0, "unit": "mm", "description": "外挂宽屏显示器宽度" },
+    { "alias": "monitor_h", "value": 335.0, "unit": "mm", "description": "外挂宽屏显示器高度" },
+    { "alias": "tray_w", "value": 650.0, "unit": "mm", "description": "键鼠托盘宽度" },
+    { "alias": "tray_d", "value": 230.0, "unit": "mm", "description": "键鼠托盘深度" },
+    { "alias": "pcb_w", "value": 420.0, "unit": "mm", "description": "内部示例 PCB 长度 (X)" },
+    { "alias": "pcb_d", "value": 320.0, "unit": "mm", "description": "内部示例 PCB 宽度 (Y)" },
+    { "alias": "pcb_t", "value": 5.0, "unit": "mm", "description": "内部示例 PCB 厚度 (Z)" }
+  ]
+}

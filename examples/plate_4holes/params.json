@@ -1,0 +1,36 @@
+{
+  "model_name": "Plate4Holes",
+  "sheet_name": "Params",
+  "parameters": [
+    {
+      "alias": "length",
+      "value": 60.0,
+      "unit": "mm",
+      "description": "板材总长度 (X)"
+    },
+    {
+      "alias": "width",
+      "value": 40.0,
+      "unit": "mm",
+      "description": "板材总宽度 (Y)"
+    },
+    {
+      "alias": "thickness",
+      "value": 5.0,
+      "unit": "mm",
+      "description": "板材厚度 (Z)"
+    },
+    {
+      "alias": "hole_diameter",
+      "value": 5.0,
+      "unit": "mm",
+      "description": "四角通孔直径"
+    },
+    {
+      "alias": "edge_offset",
+      "value": 6.0,
+      "unit": "mm",
+      "description": "孔心距四边距离"
+    }
+  ]
+}

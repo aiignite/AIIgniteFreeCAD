@@ -1,0 +1,10 @@
+{
+  "expected_solids": 1,
+  "require_valid_shape": true,
+  "require_closed": true,
+  "expected_volume_mm3": 34589.0,
+  "volume_tolerance_pct": 1.0,
+  "expected_bbox_mm": [60.0, 40.0, 95.0],
+  "bbox_tolerance_mm": 0.2,
+  "min_wall_thickness_mm": 2.4
+}

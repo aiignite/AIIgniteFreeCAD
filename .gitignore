@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+.DS_Store
+
+# Tool transient state
+.mimosa/
+
+# FreeCAD transient / backup artifacts
+*.FCBak
+*.FCStd1
+.backups/
+output/

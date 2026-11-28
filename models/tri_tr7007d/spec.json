@@ -1,0 +1,18 @@
+{
+  "model_name": "TRI_TR7007D_3D_SPI",
+  "expected_chassis_bbox_mm": [1100.0, 1540.0, 1550.0],
+  "chassis_bbox_tolerance_mm": 15.0,
+  "expected_overall_height_mm": 2180.0,
+  "overall_height_tolerance_mm": 30.0,
+  "expected_min_z_mm": 0.0,
+  "expected_subassemblies": [
+    "LevelingFeet",
+    "Chassis",
+    "FrontHood",
+    "ControlPanel",
+    "LowerDoors",
+    "SignalTower",
+    "Workstation",
+    "Internal_SPI"
+  ]
+}

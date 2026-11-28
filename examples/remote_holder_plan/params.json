@@ -1,0 +1,66 @@
+{
+  "model_name": "WallRemoteHolder",
+  "sheet_name": "Params",
+  "parameters": [
+    {
+      "alias": "outer_width",
+      "value": 60.0,
+      "unit": "mm",
+      "description": "收纳盒总宽 (X)"
+    },
+    {
+      "alias": "outer_depth",
+      "value": 40.0,
+      "unit": "mm",
+      "description": "收纳盒总深 (Y)"
+    },
+    {
+      "alias": "total_height",
+      "value": 95.0,
+      "unit": "mm",
+      "description": "含圆角背板总高 (Z)"
+    },
+    {
+      "alias": "basket_height",
+      "value": 70.0,
+      "unit": "mm",
+      "description": "前部收纳篮高度"
+    },
+    {
+      "alias": "backplate_thickness",
+      "value": 3.0,
+      "unit": "mm",
+      "description": "背板最小厚度（严禁被凹腔过切）"
+    },
+    {
+      "alias": "wall_thickness",
+      "value": 2.5,
+      "unit": "mm",
+      "description": "侧壁与底壁厚度"
+    },
+    {
+      "alias": "u_cutout_width",
+      "value": 26.0,
+      "unit": "mm",
+      "description": "前开口 U 形槽宽度"
+    },
+    {
+      "alias": "u_cutout_depth",
+      "value": 35.0,
+      "unit": "mm",
+      "description": "前开口 U 形槽深度"
+    },
+    {
+      "alias": "screw_hole_diameter",
+      "value": 4.0,
+      "unit": "mm",
+      "description": "背板沉头螺丝通孔直径"
+    },
+    {
+      "alias": "countersink_diameter",
+      "value": 8.0,
+      "unit": "mm",
+      "description": "沉头锥面外径"
+    }
+  ]
+}
